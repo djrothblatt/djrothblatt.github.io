@@ -1,0 +1,49 @@
+:root {
+    --bg-color: #faf9e6;
+    --text-color: #000;
+    --bg-color-accent: #ffc9e6;
+    --link-color: #ffc9aa;
+    --link-visited-color: #ccc9ff;
+}
+
+body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: var(--link-color);
+}
+
+a:visited {
+    color: var(--link-visited-color);
+}
+
+menu {
+    display: flex;
+    gap: .25rem;
+}
+
+nav li {
+    list-style-type: none;
+    padding: .5rem;
+}
+
+nav li.selected {
+    background: var(--bg-color-accent);
+    border-radius: 15%;
+}
+
+summary h1, summary h2, summary h3 {
+    display: inline-block;
+}
+
+sup {
+    background: var(--bg-color-accent);
+    border-radius: 15%;
+    padding: .05rem;
+}

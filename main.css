@@ -42,11 +42,11 @@ nav {
 
     li {
         list-style-type: none;
-        padding: .5rem;
+        padding: .25rem;
 
         &.selected {
             background: var(--bg-color-accent);
-            border-radius: 15%;
+            border-radius: 10%;
         }
     }
 }

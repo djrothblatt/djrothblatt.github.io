@@ -9,9 +9,15 @@
     --summary-color-h3: var(--link-visited-color);
 }
 
+@font-face {
+    font-family: Iosevka;
+    src: url(Iosevka-Regular.ttc);
+}
+
 body {
     background: var(--bg-color);
     color: var(--text-color);
+    font-family: Iosevka Web;
 }
 
 main {

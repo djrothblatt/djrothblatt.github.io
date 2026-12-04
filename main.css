@@ -5,6 +5,8 @@
     --border-color-accent: #ffa0e6;
     --link-color: #3a32c7;
     --link-visited-color: #7f4828;
+    --summary-color-h2: var(--link-color);
+    --summary-color-h3: var(--link-visited-color);
 }
 
 body {
@@ -50,8 +52,15 @@ nav {
 }
 
 summary {
-    h1, h2, h3 {
+    &:has(> h2) {
+        color: var(--summary-color-h2);
+    }
+    &:has(> h3) {
+        color: var(--summary-color-h3);
+    }
+    h2, h3 {
         display: inline-block;
+        margin: .2rem;
     }
 }
 

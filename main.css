@@ -26,33 +26,37 @@ aside {
 
 a {
     text-decoration: none;
+
+    &:link {
+        color: var(--link-color);
+    }
+
+    &:visited {
+        color: var(--link-visited-color);
+    }
 }
 
-a:link {
-    color: var(--link-color);
+nav {
+    menu {
+        display: flex;
+        gap: .25rem;
+    }
+
+    li {
+        list-style-type: none;
+        padding: .5rem;
+
+        &.selected {
+            background: var(--bg-color-accent);
+            border-radius: 15%;
+        }
+    }
 }
 
-a:visited {
-    color: var(--link-visited-color);
-}
-
-nav menu {
-    display: flex;
-    gap: .25rem;
-}
-
-nav li {
-    list-style-type: none;
-    padding: .5rem;
-}
-
-nav li.selected {
-    background: var(--bg-color-accent);
-    border-radius: 15%;
-}
-
-summary h1, summary h2, summary h3 {
-    display: inline-block;
+summary {
+    h1, h2, h3 {
+        display: inline-block;
+    }
 }
 
 sup {

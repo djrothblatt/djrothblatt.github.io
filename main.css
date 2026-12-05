@@ -8,6 +8,8 @@
     --summary-color-h2: var(--link-color);
     --summary-color-h3: var(--link-visited-color);
     --aside-text-color: color-mix(in srgb, var(--border-color-accent) 60%, #000 40%);
+    --popover-text-color: var(--aside-text-color);
+    --popover-trigger-text-color: var(--aside-text-color);
 }
 
 @font-face {
@@ -40,8 +42,6 @@ article {
     }
 }
 
-
-
 a {
     text-decoration: none;
 
@@ -71,22 +71,28 @@ nav {
     }
 }
 
-summary {
-    &:has(> h2) {
-        color: var(--summary-color-h2);
+details {
+    & > p {
+        width: 55vw;
     }
-    &:has(> h3) {
-        color: var(--summary-color-h3);
-    }
-    h2, h3 {
-        display: inline-block;
-        margin: .2rem;
+
+    summary {
+        &:has(> h2) {
+            color: var(--summary-color-h2);
+        }
+        &:has(> h3) {
+            color: var(--summary-color-h3);
+        }
+        h2, h3 {
+            display: inline-block;
+            margin: .2rem;
+        }
     }
 }
 
 sup {
     button {
-        color: var(--link-color);
+        color: var(--popover-trigger-text-color);
         background: var(--bg-color-accent);
         border-radius: 15%;
         padding: .1rem;
@@ -95,6 +101,7 @@ sup {
 }
 
 [popover]:popover-open {
+    color: var(--popover-text-color);
     background: var(--bg-color-accent);
     border: 1px solid var(--border-color-accent);
     position-area: top right;

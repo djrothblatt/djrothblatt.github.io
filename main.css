@@ -1,8 +1,8 @@
 :root {
     --bg-color: #faf9e6;
     --text-color: #000;
-    --bg-color-accent: #ffc9e6;
-    --border-color-accent: #ffa0e6;
+    --bg-color-accent: #fff;
+    --border-color-accent: #000;
     --link-color: #3a32c7;
     --link-visited-color: #7f4828;
     --summary-color-h2: var(--link-color);
@@ -94,13 +94,15 @@ details {
     }
 }
 
-sup {
-    button {
-        color: var(--popover-trigger-text-color);
-        background: var(--bg-color-accent);
-        border-radius: 15%;
+button {
+    color: var(--popover-trigger-text-color);
+    background: var(--bg-color-accent);
+    border-radius: 15%;
+    padding: .2rem;
+    border: none;
+
+    &:has(> sup) {
         padding: .1rem;
-        border: none;
     }
 }
 
@@ -110,4 +112,9 @@ sup {
     border: 1px solid var(--border-color-accent);
     position-area: top right;
     margin: 0 0 0 0.25rem;
+}
+
+fieldset {
+    display: flex;
+    flex-direction: column;
 }

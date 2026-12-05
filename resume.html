@@ -7,6 +7,7 @@
         <link rel="stylesheet" type="text/css" href="main.css" />
         <link href="https://iosevka-webfonts.github.io/iosevka/Iosevka.css" rel="stylesheet" />
         <script src="https://kit.fontawesome.com/d536643cb4.js" crossorigin="anonymous"></script>
+        <script src="theme-picker.js"></script>
     </head>
     <body>
         <nav aria-label="Things Dan does">
@@ -17,6 +18,19 @@
                 <li><a href="https://www.linkedin.com/in/daniel-rothblatt/"><i class="fa-brands fa-square-linkedin">My LinkedIn</i></a></li>
                 <li><a href="https://github.com/djrothblatt"><i class="fa-brands fa-square-github">My GitHub</i></a></li>
                 <li><a href="mailto:djrothblatt@gmail.com"><i class="fa-solid fa-square-envelope">Email me</i></a></li>
+                <li>
+                    <button popovertarget="theme-picker">Theme</button>
+                    <form id="theme-picker" popover>
+                        <fieldset>
+                            <legend>Choose your favorite flavor:</legend>
+                            <label for="mint">Plain<input name="theme" type="radio" value="plain" /></label>
+                            <label for="mint">Mint<input name="theme" type="radio" value="mint" /></label>
+                            <label for="strawberry">Strawberry<input name="theme" type="radio" value="strawberry" /></label>
+                            <label for="banana">Banana<input name="theme" type="radio" value="banana" /></label>
+                            <label for="peanut">Peanut<input name="theme" type="radio" value="peanut" /></label>
+                        </fieldset>
+                    </form>
+                </li>
             </menu>
         </nav>
         <main>

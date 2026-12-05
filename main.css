@@ -27,19 +27,23 @@ main {
     display: flex;
 }
 
-article {
-    & > p {
-        float: left;
-        width: 55%;
-    }
-    aside {
-        float: right;
-        width: 40%;
-        box-shadow: inset 5px 0 5px -5px var(--border-color-accent);
-        padding: 0 1rem;
-        margin: 0.25rem 0.5rem;
-        color: var(--aside-text-color);
-    }
+p:has(+ aside) {
+    float: left;
+    width: 55vw;
+}
+
+ul:has(+ aside) {
+    float: left;
+    width: 53vw;
+}
+
+aside {
+    float: right;
+    width: 40vw;
+    box-shadow: inset 5px 0 5px -5px var(--border-color-accent);
+    padding: 0 1rem;
+    margin: 0.25rem 0.5rem;
+    color: var(--aside-text-color);
 }
 
 a {

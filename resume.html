@@ -36,7 +36,80 @@
         <main>
             <article>
                 <h1>My resume</h1>
-                <p>If you're looking for the one-page PDF, click <a href="daniel-rothblatt-resume.pdf">here</a>.</p>
+                <p>If you're looking for the one-page PDF, click <a href="daniel-rothblatt-resume.pdf">here</a>. For a longer, more holistic description of my experience, read on.</p>
+
+                <details name="outer">
+                    <summary><h2>Frontend</h2></summary>
+                    <p>I started out mostly working on the frontend, and I still consider myself somewhat frontend-leaning. </p>
+                    <section class="flex-helper">
+                        <p>
+                            I've been using React since the bad old days of class components. I've watched React change for the better (mostly) for a decade and grown with it. That's not to say I can't function without a framework,<sup><button interestfor="note-1">1</button></sup> but I've gotten quite good at working within one.</p>
+
+                        <aside>
+                            <p>As frontend frameworks slowly converge on the same ideas—componential markup, reactive state implemented with signals—the importance of a specific framework has decreased. While my professional experience has been mostly in React,<sup><button interestfor="note-2">2</button></sup> I'll happily pick up anything. I'm especially interested in <a href="https://www.solidjs.com" target="_blank">Solid</a>, which feels like React rebuilt from first principles. What can I say, I <i>like</i> JSX!</p>
+                        </aside>
+                    </section>
+
+                    <details name="inner">
+                        <summary><h3>Some things I've done</h3></summary>
+                        <ul>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                        </ul>
+                    </details>
+                </details>
+                <details name="outer">
+                    <summary><h2>Backend</h2></summary>
+                    <section class="flex-helper">
+                        <p></p>
+
+                        <aside>
+                            <p></p>
+                        </aside>
+                    </section>
+
+                    <details name="inner">
+                        <summary><h3>Some things I've done</h2></summary>
+                        <ul>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                        </ul>
+                    </details>
+                </details>
+                <details name="outer">
+                    <summary><h2>Programming Style</h2></summary>
+                    <section>
+                        <p></p>
+                        <aside>
+                            <p></p>
+                        </aside>
+                    </section>
+                </details>
+                <details name="outer">
+                    <summary><h2>Tools</h2></summary>
+                    <section>
+                        <ul>
+                            <li>Emacs</li>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                            <li></li>
+                        </ul>
+                        <aside>
+                            <p>I started using Emacs before my first software engineering job. After over ten years shaping it to fit my needs, I've made it into easily the best tool I use. The design of this website, with its collapsible headings and subheadings, was inspired by <a href="https://orgmode.org">Org Mode</a>, which I use for everything from taking notes at work to scheduling reminders for my chores at home. I can do tricky things in Git with ease thanks to <a href="https://magit.vc">Magit</a>. Emacs enables me to edit at the speed of thought while remaining confident I'm doing the right thing.</p>
+                        </aside>
+                    </section>
+                </details>
+                <footer>
+                    <p id="note-1" popover>This page is built in vanilla JS</p>
+                    <p id="note-2" popover>I've also done a small amount of Svelte</p>
+                </footer>
             </article>
         </main>
     </body>

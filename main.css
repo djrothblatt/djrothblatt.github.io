@@ -7,6 +7,7 @@
     --link-visited-color: #7f4828;
     --summary-color-h2: var(--link-color);
     --summary-color-h3: var(--link-visited-color);
+    --aside-text-color: color-mix(in srgb, var(--border-color-accent) 60%, #000 40%);
 }
 
 @font-face {
@@ -25,8 +26,21 @@ main {
 }
 
 article {
-    width: 60vw;
+    & > p {
+        float: left;
+        width: 55%;
+    }
+    aside {
+        float: right;
+        width: 40%;
+        box-shadow: inset 5px 0 5px -5px var(--border-color-accent);
+        padding: 0 1rem;
+        margin: 0.25rem 0.5rem;
+        color: var(--aside-text-color);
+    }
 }
+
+
 
 a {
     text-decoration: none;

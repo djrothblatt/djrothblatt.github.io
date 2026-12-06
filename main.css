@@ -21,6 +21,7 @@ body {
     background: var(--bg-color);
     color: var(--text-color);
     font-family: Iosevka Web;
+    font-size: 14pt;
 }
 
 .flex-helper {
@@ -33,9 +34,19 @@ article {
     flex-direction: column;
 }
 
-p:has(+ aside) {
-    float: left;
-    width: 55vw;
+h1 {
+    word-spacing: -7px;
+}
+
+h2, h3 {
+    word-spacing: -2px;
+}
+
+p {
+    &:has(+ aside) {
+        float: left;
+        width: 55vw;
+    }
 }
 
 ul:has(+ aside) {

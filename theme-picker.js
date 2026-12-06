@@ -30,10 +30,14 @@ const setTheme = theme => {
 }
 
 window.onload = () => {
-  setTheme(localStorage.getItem("theme") ?? "plain");
+  const storedTheme = localStorage.getItem("theme") ?? "plain";
+  setTheme(storedTheme);
   document
     .querySelectorAll("#theme-picker input")
-    .forEach(input => input.onchange = (e) => {
-        setTheme(e.target.value);
-    });
+    .forEach(input => {
+    input.checked = input.value === storedTheme;
+    input.onchange = (e) => {
+      setTheme(e.target.value);
+    }
+  });
 };

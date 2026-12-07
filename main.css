@@ -48,10 +48,10 @@ h2, h3 {
 }
 
 p {
+    width: 55vw;
+
     &:has(+ aside) {
         float: left;
-        width: 55vw;
-
         @media (orientation: portrait) {
             width: 90vw;
             float: none;

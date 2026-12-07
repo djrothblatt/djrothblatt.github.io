@@ -21,12 +21,17 @@ body {
     background: var(--bg-color);
     color: var(--text-color);
     font-family: Iosevka Web;
-    font-size: 14pt;
+    font-size: 12pt;
 }
 
 .flex-helper {
     display: flex;
     flex-direction: row;
+
+    @media (orientation: portrait) {
+        flex-direction: column;
+        align-items: center;
+    }
 }
 
 article {
@@ -46,12 +51,25 @@ p {
     &:has(+ aside) {
         float: left;
         width: 55vw;
+
+        @media (orientation: portrait) {
+            width: 90vw;
+            float: none;
+            text-align: justify;
+        }
     }
 }
 
-ul:has(+ aside) {
-    float: left;
-    width: 53vw;
+ul {
+    &:has(+ aside) {
+        float: left;
+        width: 53vw;
+
+        @media (orientation: portrait) {
+            width: 90vw;
+            float: none;
+        }
+    }
 }
 
 aside {
@@ -61,6 +79,12 @@ aside {
     padding: 0 1rem;
     margin: 0.25rem 0.5rem;
     color: var(--aside-text-color);
+
+    @media (orientation: portrait) {
+        width: 90vw;
+        float: none;
+        box-shadow: none;
+    }
 }
 
 a {
@@ -79,6 +103,11 @@ nav {
     menu {
         display: flex;
         gap: .25rem;
+
+        @media (orientation: portrait) {
+            gap: .1rem;
+            padding: 0;
+        }
     }
 
     li {
@@ -88,6 +117,12 @@ nav {
         &.selected {
             background: var(--bg-color-accent);
             border-radius: 10%;
+        }
+
+        @media (orientation: portrait) {
+            padding: .10rem;
+            text-align: start;
+            font-size: 12pt;
         }
     }
 }

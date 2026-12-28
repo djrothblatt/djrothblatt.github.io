@@ -5,8 +5,8 @@
     --border-color-accent: #000;
     --link-color: #3a32c7;
     --link-visited-color: #7f4828;
-    --summary-color-h2: var(--link-color);
-    --summary-color-h3: var(--link-visited-color);
+    --summary-color-h2: color-mix(in srgb, var(--bg-color-accent) 40%, #000 60%);
+    --summary-color-h3: color-mix(in srgb, var(--bg-color-accent) 60%, #000 40%);
     --aside-text-color: color-mix(in srgb, var(--border-color-accent) 60%, #000 40%);
     --popover-text-color: var(--aside-text-color);
     --popover-trigger-text-color: var(--aside-text-color);
